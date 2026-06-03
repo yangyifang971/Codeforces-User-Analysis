@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Codeforces User Analysis - tourist</title>
+<style>
+body{font-family:'Segoe UI',Arial;background:#f0f2f5;padding:20px;}
+.container{max-width:1300px;margin:0 auto;}
+.user-card{background:linear-gradient(135deg,#1a1a2e,#16213e);border-radius:15px;padding:25px;margin-bottom:25px;color:white;}
+.user-id{font-size:42px;font-weight:bold;color:#FF0000;}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:15px;margin-bottom:25px;}
+.stat-card{background:white;border-radius:12px;padding:18px;text-align:center;box-shadow:0 2px 8px rgba(0,0,0,0.1);}
+.stat-value{font-size:32px;font-weight:bold;color:#1a1a2e;}
+.stat-label{font-size:13px;color:#666;}
+.table-wrapper{background:white;border-radius:12px;overflow-x:auto;}
+table{width:100%;border-collapse:collapse;font-size:13px;}
+th{background:#1a1a2e;color:white;padding:12px;}
+td{padding:10px;border-bottom:1px solid #e0e0e0;text-align:center;}
+tr:hover{background:#f5f5f5;}
+.positive{color:#28a745;font-weight:bold;}
+.negative{color:#dc3545;font-weight:bold;}
+.solved{display:inline-block;background:#28a745;color:white;border-radius:3px;padding:2px 5px;font-size:11px;margin:1px;}
+.practiced{display:inline-block;background:#fd7e14;color:white;border-radius:3px;padding:2px 5px;font-size:11px;margin:1px;}
+.legend{margin-bottom:15px;font-size:12px;padding:10px;background:#f8f9fa;border-radius:5px;}
+</style>
+</head>
+<body>
+<div class="container">
+<div class="user-card">
+<div class="user-id">tourist</div>
+<div>Current Rating: <strong>3428</strong> | Title: Legendary Grandmaster</div>
+</div>
+<div class="stats-grid">
+<div class="stat-card"><div class="stat-value">303</div><div class="stat-label">Total Contests</div></div>
+<div class="stat-card"><div class="stat-value">4009</div><div class="stat-label">Peak Rating</div></div>
+<div class="stat-card"><div class="stat-value">12</div><div class="stat-label">Contests (180d)</div></div>
+<div class="stat-card"><div class="stat-value">3755</div><div class="stat-label">Peak Rating (180d)</div></div>
+</div>
+<div class="table-wrapper">
+<h3>Contest History</h3>
+<div class="legend"> Legend: <span class="solved">A</span> = Solved in contest &nbsp; <span class="practiced">A</span> = Solved after contest</div>
+<table>
+<thead>
+<tr>
+<th>Contest Name</th>
+<th>Date</th>
+<th>Rating Before</th>
+<th>Rating After</th>
+<th>Change</th>
+<th>Rank</th>
+<th>Practice Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:left">Spectral::Cup 2026 Round 2 (Codeforces Rou...</span></td>
+<td>2026-05-24</span></td>
+<td>3473</span></td>
+<td style="color:#FF0000;">3428</span></td>
+<td class="negative">-45</span></td>
+<td><strong>11</strong></span></td>
+<td><span class="solved">A</span> <span class="solved">B</span> <span class="solved">C</span> <span class="solved">D</span> <span class="solved">E</span> <span class="solved">F</span> <span class="solved">H</span> </span></td>
+</tr>
+<tr>
+<td style="text-align:left">Spectral::Cup 2026 Round 1 (Codeforces Rou...</span></td>
+<td>2026-04-26</span></td>
+<td>3544</span></td>
+<td style="color:#FF0000;">3473</span></td>
+<td class="negative">-71</span></td>
+<td><strong>13</strong></span></td>
+<td><span class="solved">A</span> <span class="solved">B</span> <span class="solved">C</span> <span class="solved">D</span> <span class="solved">E</span> <span class="solved">F</span> <span class="solved">H</span> </span></td>
+</tr>
+<tr>
+<td style="text-align:left">Codeforces Round 1093 (Div. 1)</span></td>
+<td>2026-04-14</span></td>
+<td>3755</span></td>
+<td style="color:#FF0000;">3544</span></td>
+<td class="negative">-211</span></td>
+<td><strong>42</strong></span></td>
+<td><span class="solved">A</span> <span class="solved">B</span> <span class="solved">C</span> <span class="practiced">D</span> <span class="solved">E</span> </span></td>
+</tr>
+<tr>
+<td style="text-align:left">Nebius Round 2 (Codeforces Round 1088, Div...</span></td>
+<td>2026-03-29</span></td>
+<td>3719</span></td>
+<td style="color:#FF0000;">3755</span></td>
+<td class="positive">+36</span></td>
+<td><strong>2</strong></span></td>
+<td><span class="solved">A</span> <span class="solved">B</span> <span class="solved">C</span> <span class="solved">D</span> <span class="solved">E</span> <span class="solved">F</span> <span class="solved">G</span> <span class="solved">H</span> </span></td>
+</tr>
+<tr>
+<td style="text-align:left">Codeforces Round 1085 (Div. 1 + Div. 2)</span></td>
+<td>2026-03-09</span></td>
+<td>3718</span></td>
+<td style="color:#FF0000;">3719</span></td>
+<td class="positive">+1</span></td>
+<td><strong>3</strong></span></td>
+<td><span class="solved">A</span> <span class="solved">B</span> <span class="solved">C</span> <span class="solved">D</span> <span class="solved">E</span> <span class="solved">F</span> <span class="solved">G</span> </span></td>
+</tr>
+<tr>
+<td style="text-align:left">Codeforces Round 1082 (Div. 1)</span></td>
+<td>2026-02-24</span></td>
+<td>3593</span></td>
+<td style="color:#FF0000;">3718</span></td>
+<td class="positive">+125</span></td>
+<td><strong>1</strong></span></td>
+<td><span class="solved">A</span> <span class="solved">B</span> <span class="solved">C</span> <span class="solved">D</span> <span class="solved">E</span> <span class="solved">F</span> <span class="solved">G</span> </span></td>
+</tr>
+<tr>
+<td style="text-align:left">Codeforces Round 1079 (Div. 1)</span></td>
+<td>2026-02-12</span></td>
+<td>3533</span></td>
+<td style="color:#FF0000;">3593</span></td>
+<td class="positive">+60</span></td>
+<td><strong>2</strong></span></td>
+<td><span class="solved">A</span> <span class="solved">B</span> <span class="solved">C</span> <span class="solved">D</span> <span class="solved">E</span> <span class="practiced">F</span> </span></td>
+</tr>
+<tr>
+<td style="text-align:left">Codeforces Round 1077 (Div. 1)</span></td>
+<td>2026-01-30</span></td>
+<td>3513</span></td>
+<td style="color:#FF0000;">3533</span></td>
+<td class="positive">+20</span></td>
+<td><strong>5</strong></span></td>
+<td><span class="solved">A</span> <span class="solved">B</span> <span class="solved">C</span> <span class="solved">D</span> <span class="solved">E</span> <span class="solved">F</span> </span></td>
+</tr>
+<tr>
+<td style="text-align:left">Codeforces Round 1073 (Div. 1)</span></td>
+<td>2026-01-18</span></td>
+<td>3478</span></td>
+<td style="color:#FF0000;">3513</span></td>
+<td class="positive">+35</span></td>
+<td><strong>4</strong></span></td>
+<td><span class="solved">A</span> <span class="solved">B</span> <span class="solved">C</span> <span class="solved">D</span> <span class="solved">E</span> </span></td>
+</tr>
+<tr>
+<td style="text-align:left">Hello 2026</span></td>
+<td>2026-01-08</span></td>
+<td>3583</span></td>
+<td style="color:#FF0000;">3478</span></td>
+<td class="negative">-105</span></td>
+<td><strong>25</strong></span></td>
+<td><span class="solved">A</span> <span class="solved">B</span> <span class="solved">C</span> <span class="solved">D</span> <span class="solved">E</span> <span class="solved">F</span> </span></td>
+</tr>
+<tr>
+<td style="text-align:left">Good Bye 2025</span></td>
+<td>2025-12-28</span></td>
+<td>3718</span></td>
+<td style="color:#FF0000;">3583</span></td>
+<td class="negative">-135</span></td>
+<td><strong>28</strong></span></td>
+<td><span class="solved">A</span> <span class="solved">B</span> <span class="solved">C</span> <span class="solved">D</span> <span class="solved">E</span> <span class="solved">F</span> </span></td>
+</tr>
+<tr>
+<td style="text-align:left">Codeforces Global Round 31 (Div. 1 + Div. 2)</span></td>
+<td>2025-12-20</span></td>
+<td>3757</span></td>
+<td style="color:#FF0000;">3718</span></td>
+<td class="negative">-39</span></td>
+<td><strong>6</strong></span></td>
+<td><span class="solved">A</span> <span class="solved">B</span> <span class="solved">C</span> <span class="solved">D</span> <span class="solved">E</span> <span class="solved">F</span> <span class="solved">H</span> </span></td>
+</tr>
+<tr>
+<td style="text-align:left">Codeforces Round 1066 (Div. 1 + Div. 2)</span></td>
+<td>2025-11-23</span></td>
+<td>3652</span></td>
+<td style="color:#FF0000;">3757</span></td>
+<td class="positive">+105</span></td>
+<td><strong>1</strong></span></td>
+<td><span class="solved">A</span> <span class="solved">B</span> <span class="solved">C</span> <span class="solved">D</span> <span class="solved">E</span> <span class="solved">F</span> <span class="solved">G</span> <span class="solved">H</span> </span></td>
+</tr>
+<tr>
+<td style="text-align:left">Codeforces Global Round 30 (Div. 1 + Div. 2)</span></td>
+<td>2025-11-07</span></td>
+<td>3747</span></td>
+<td style="color:#FF0000;">3652</span></td>
+<td class="negative">-95</span></td>
+<td><strong>11</strong></span></td>
+<td><span class="solved">A</span> <span class="solved">B</span> <span class="solved">C</span> <span class="solved">D</span> <span class="practiced">E</span> <span class="solved">F</span> <span class="solved">G</span> </span></td>
+</tr>
+<tr>
+<td style="text-align:left">Pinely Round 5 (Div. 1 + Div. 2)</span></td>
+<td>2025-10-31</span></td>
+<td>3629</span></td>
+<td style="color:#FF0000;">3747</span></td>
+<td class="positive">+118</span></td>
+<td><strong>1</strong></span></td>
+<td><span class="solved">A</span> <span class="solved">B</span> <span class="solved">C</span> <span class="solved">D</span> <span class="solved">E</span> <span class="solved">F</span> <span class="solved">G</span> </span></td>
+</tr>
+<tr>
+<td style="text-align:left">Codeforces Round 1058 (Div. 1)</span></td>
+<td>2025-10-13</span></td>
+<td>3616</span></td>
+<td style="color:#FF0000;">3629</span></td>
+<td class="positive">+13</span></td>
+<td><strong>4</strong></span></td>
+<td><span class="solved">A</span> <span class="solved">B</span> <span class="solved">C</span> <span class="solved">D</span> <span class="solved">F</span> </span></td>
+</tr>
+<tr>
+<td style="text-align:left">Squarepoint Challenge (Codeforces Round 10...</span></td>
+<td>2025-10-04</span></td>
+<td>3619</span></td>
+<td style="color:#FF0000;">3616</span></td>
+<td class="negative">-3</span></td>
+<td><strong>6</strong></span></td>
+<td><span class="solved">A</span> <span class="solved">B</span> <span class="solved">C</span> <span class="solved">D</span> <span class="solved">E</span> <span class="solved">F</span> <span class="solved">G</span> <span class="solved">H</span> </span></td>
+</tr>
+<tr>
+<td style="text-align:left">Codeforces Round 1046 (Div. 1)</span></td>
+<td>2025-08-29</span></td>
+<td>3791</span></td>
+<td style="color:#FF0000;">3619</span></td>
+<td class="negative">-172</span></td>
+<td><strong>20</strong></span></td>
+<td><span class="solved">A</span> <span class="solved">B</span> <span class="solved">C</span> <span class="solved">D</span> </span></td>
+</tr>
+<tr>
+<td style="text-align:left">Atto Round 1 (Codeforces Round 1041, Div. ...</span></td>
+<td>2025-08-08</span></td>
+<td>3820</span></td>
+<td style="color:#FF0000;">3791</span></td>
+<td class="negative">-29</span></td>
+<td><strong>4</strong></span></td>
+<td><span class="solved">A</span> <span class="solved">B</span> <span class="solved">C</span> <span class="solved">D</span> <span class="solved">E</span> <span class="solved">F</span> <span class="practiced">G</span> <span class="solved">H</span> </span></td>
+</tr>
+<tr>
+<td style="text-align:left">Order Capital Round 1 (Codeforces Round 10...</span></td>
+<td>2025-07-20</span></td>
+<td>3723</span></td>
+<td style="color:#FF0000;">3820</span></td>
+<td class="positive">+97</span></td>
+<td><strong>1</strong></span></td>
+<td><span class="solved">A</span> <span class="solved">B</span> <span class="solved">C</span> <span class="solved">D</span> <span class="solved">E</span> <span class="solved">F</span> <span class="solved">G</span> </span></td>
+</tr>
+<tr>
+<td style="text-align:left">EPIC Institute of Technology Round Summer ...</span></td>
+<td>2025-07-07</span></td>
+<td>3777</span></td>
+<td style="color:#FF0000;">3723</span></td>
+<td class="negative">-54</span></td>
+<td><strong>4</strong></span></td>
+<td><span class="solved">A</span> <span class="solved">B</span> <span class="solved">C</span> <span class="solved">D</span> <span class="solved">E</span> <span class="solved">F</span> <span class="solved">G</span> </span></td>
+</tr>
+<tr>
+<td style="text-align:left">Codeforces Round 1028 (Div. 1)</span></td>
+<td>2025-06-01</span></td>
+<td>3843</span></td>
+<td style="color:#FF0000;">3777</span></td>
+<td class="negative">-66</span></td>
+<td><strong>6</strong></span></td>
+<td><span class="solved">A</span> <span class="solved">B</span> <span class="solved">D</span> <span class="solved">E</span> </span></td>
+</tr>
+<tr>
+<td style="text-align:left">Codeforces Round 1024 (Div. 1)</span></td>
+<td>2025-05-12</span></td>
+<td>3850</span></td>
+<td style="color:#FF0000;">3843</span></td>
+<td class="negative">-7</span></td>
+<td><strong>2</strong></span></td>
+<td><span class="solved">A</span> <span class="solved">B</span> <span class="solved">C</span> <span class="solved">D</span> <span class="solved">E</span> <span class="solved">F</span> </span></td>
+</tr>
+<tr>
+<td style="text-align:left">Codeforces Round 1021 (Div. 1)</span></td>
+<td>2025-04-26</span></td>
+<td>3761</span></td>
+<td style="color:#FF0000;">3850</span></td>
+<td class="positive">+89</span></td>
+<td><strong>1</strong></span></td>
+<td><span class="solved">A</span> <span class="solved">B</span> <span class="solved">C</span> <span class="solved">D</span> <span class="solved">E</span> <span class="solved">F</span> </span></td>
+</tr>
+<tr>
+<td style="text-align:left">Neowise Labs Contest 1 (Codeforces Round 1...</span></td>
+<td>2025-04-20</span></td>
+<td>3796</span></td>
+<td style="color:#FF0000;">3761</span></td>
+<td class="negative">-35</span></td>
+<td><strong>5</strong></span></td>
+<td><span class="solved">A</span> <span class="solved">B</span> <span class="solved">C</span> <span class="solved">D</span> <span class="solved">E</span> <span class="solved">F</span> <span class="solved">G</span> <span class="practiced">H</span> </span></td>
+</tr>
+<tr>
+<td style="text-align:left">Teza Round 1 (Codeforces Round 1015, Div. ...</span></td>
+<td>2025-04-06</span></td>
+<td>3892</span></td>
+<td style="color:#FF0000;">3796</span></td>
+<td class="negative">-96</span></td>
+<td><strong>8</strong></span></td>
+<td><span class="solved">A</span> <span class="solved">B</span> <span class="solved">C</span> <span class="solved">D</span> <span class="solved">E</span> <span class="solved">F</span> <span class="solved">G</span> <span class="practiced">H</span> </span></td>
+</tr>
+<tr>
+<td style="text-align:left">Codeforces Round 1012 (Div. 1)</span></td>
+<td>2025-03-23</span></td>
+<td>3798</span></td>
+<td style="color:#FF0000;">3892</span></td>
+<td class="positive">+94</span></td>
+<td><strong>1</strong></span></td>
+<td><span class="solved">A</span> <span class="solved">B</span> <span class="solved">C</span> <span class="solved">D</span> <span class="practiced">E</span> </span></td>
+</tr>
+<tr>
+<td style="text-align:left">Codeforces Round 1008 (Div. 1)</span></td>
+<td>2025-03-11</span></td>
+<td>3857</span></td>
+<td style="color:#FF0000;">3798</span></td>
+<td class="negative">-59</span></td>
+<td><strong>4</strong></span></td>
+<td><span class="solved">A</span> <span class="solved">B</span> <span class="solved">C</span> <span class="solved">D</span> <span class="solved">E</span> <span class="solved">F</span> </span></td>
+</tr>
+<tr>
+<td style="text-align:left">Codeforces Round 1004 (Div. 1)</span></td>
+<td>2025-02-12</span></td>
+<td>3840</span></td>
+<td style="color:#FF0000;">3857</span></td>
+<td class="positive">+17</span></td>
+<td><strong>2</strong></span></td>
+<td><span class="solved">A</span> <span class="solved">B</span> <span class="solved">C</span> <span class="solved">D</span> <span class="solved">E</span> </span></td>
+</tr>
+<tr>
+<td style="text-align:left">Ethflow Round 1 (Codeforces Round 1001, Di...</span></td>
+<td>2025-01-27</span></td>
+<td>3841</span></td>
+<td style="color:#FF0000;">3840</span></td>
+<td class="negative">-1</span></td>
+<td><strong>3</strong></span></td>
+<td><span class="solved">A</span> <span class="solved">B</span> <span class="solved">C</span> <span class="solved">D</span> <span class="solved">E</span> <span class="solved">F</span> <span class="solved">H</span> </span></td>
+</tr>
+<tr>
+<td style="text-align:left">IAEPC Preliminary Contest (Codeforces Roun...</span></td>
+<td>2025-01-21</span></td>
+<td>3815</span></td>
+<td style="color:#FF0000;">3841</span></td>
+<td class="positive">+26</span></td>
+<td><strong>2</strong></span></td>
+<td><span class="solved">A</span> <span class="solved">B</span> <span class="solved">C</span> <span class="solved">D</span> <span class="solved">E</span> <span class="solved">F</span> <span class="solved">G</span> <span class="solved">H</span> </span></td>
+</tr>
+<tr>
+<td style="text-align:left">Hello 2025</span></td>
+<td>2025-01-05</span></td>
+<td>3985</span></td>
+<td style="color:#FF0000;">3815</span></td>
+<td class="negative">-170</span></td>
+<td><strong>13</strong></span></td>
+<td><span class="solved">A</span> <span class="solved">B</span> <span class="solved">C</span> <span class="solved">D</span> <span class="solved">E</span> <span class="solved">G</span> </span></td>
+</tr>
+<tr>
+<td style="text-align:left">Rayan Programming Contest 2024 - Selection...</span></td>
+<td>2024-12-01</span></td>
+<td>3993</span></td>
+<td style="color:#FF0000;">3985</span></td>
+<td class="negative">-8</span></td>
+<td><strong>2</strong></span></td>
+<td><span class="solved">A</span> <span class="solved">B</span> <span class="solved">C</span> <span class="solved">D</span> <span class="solved">E</span> <span class="solved">F</span> <span class="solved">G</span> <span class="solved">H</span> </span></td>
+</tr>
+<tr>
+<td style="text-align:left">CodeTON Round 9 (Div. 1 + Div. 2, Rated, P...</span></td>
+<td>2024-11-24</span></td>
+<td>4009</span></td>
+<td style="color:#FF0000;">3993</span></td>
+<td class="negative">-16</span></td>
+<td><strong>2</strong></span></td>
+<td><span class="solved">A</span> <span class="solved">B</span> <span class="solved">C</span> <span class="solved">D</span> <span class="solved">E</span> <span class="solved">F</span> <span class="solved">H</span> </span></td>
+</tr>
+<tr>
+<td style="text-align:left">Codeforces Round 969 (Div. 1)</span></td>
+<td>2024-08-31</span></td>
+<td>3947</span></td>
+<td style="color:#FF0000;">4009</span></td>
+<td class="positive">+62</span></td>
+<td><strong>1</strong></span></td>
+<td><span class="solved">A</span> <span class="solved">B</span> <span class="solved">C</span> <span class="solved">D</span> <span class="solved">E</span> <span class="solved">F</span> </span></td>
+</tr>
+<tr>
+<td style="text-align:left">Pinely Round 4 (Div. 1 + Div. 2)</span></td>
+<td>2024-07-29</span></td>
+<td>3880</span></td>
+<td style="color:#FF0000;">3947</span></td>
+<td class="positive">+67</span></td>
+<td><strong>1</strong></span></td>
+<td><span class="solved">A</span> <span class="solved">B</span> <span class="solved">C</span> <span class="solved">D</span> <span class="solved">E</span> <span class="solved">F</span> <span class="solved">G</span> <span class="solved">H</span> </span></td>
+</tr>
+<tr>
+<td style="text-align:left">Codeforces Round 959 sponsored by NEAR (Di...</span></td>
+<td>2024-07-19</span></td>
+<td>3803</span></td>
+<td style="color:#FF0000;">3880</span></td>
+<td class="positive">+77</span></td>
+<td><strong>1</strong></span></td>
+<td><span class="solved">A</span> <span class="solved">B</span> <span class="solved">C</span> <span class="solved">D</span> <span class="solved">E</span> <span class="solved">F</span> <span class="solved">G</span> <span class="practiced">H</span> </span></td>
+</tr>
+<tr>
+<td style="text-align:left">EPIC Institute of Technology Round Summer ...</span></td>
+<td>2024-07-01</span></td>
+<td>3845</span></td>
+<td style="color:#FF0000;">3803</span></td>
+<td class="negative">-42</span></td>
+<td><strong>3</strong></span></td>
+<td><span class="solved">A</span> <span class="solved">B</span> <span class="practiced">C</span> <span class="solved">D</span> <span class="solved">E</span> <span class="solved">F</span> <span class="solved">G</span> </span></td>
+</tr>
+<tr>
+<td style="text-align:left">Codeforces Global Round 26</span></td>
+<td>2024-06-10</span></td>
+<td>3757</span></td>
+<td style="color:#FF0000;">3845</span></td>
+<td class="positive">+88</span></td>
+<td><strong>1</strong></span></td>
+<td><span class="solved">A</span> <span class="solved">B</span> <span class="solved">C</span> <span class="solved">D</span> <span class="practiced">E</span> <span class="solved">F</span> <span class="solved">G</span> <span class="solved">H</span> </span></td>
+</tr>
+<tr>
+<td style="text-align:left">Codeforces Round 947 (Div. 1 + Div. 2)</span></td>
+<td>2024-05-26</span></td>
+<td>3690</span></td>
+<td style="color:#FF0000;">3757</span></td>
+<td class="positive">+67</span></td>
+<td><strong>1</strong></span></td>
+<td><span class="solved">A</span> <span class="solved">B</span> <span class="solved">C</span> <span class="solved">D</span> <span class="solved">E</span> <span class="solved">F</span> <span class="practiced">G</span> <span class="practiced">H</span> </span></td>
+</tr>
+<tr>
+<td style="text-align:left">Codeforces Round 942 (Div. 1)</span></td>
+<td>2024-05-01</span></td>
+<td>3565</span></td>
+<td style="color:#FF0000;">3690</span></td>
+<td class="positive">+125</span></td>
+<td><strong>1</strong></span></td>
+<td><span class="solved">A</span> <span class="solved">B</span> <span class="solved">C</span> <span class="solved">D</span> <span class="solved">E</span> </span></td>
+</tr>
+<tr>
+<td style="text-align:left">CodeTON Round 8 (Div. 1 + Div. 2, Rated, P...</span></td>
+<td>2024-03-31</span></td>
+<td>3572</span></td>
+<td style="color:#FF0000;">3565</span></td>
+<td class="negative">-7</span></td>
+<td><strong>6</strong></span></td>
+<td><span class="solved">A</span> <span class="solved">B</span> <span class="solved">C</span> <span class="solved">D</span> <span class="solved">E</span> <span class="solved">F</span> <span class="solved">G</span> </span></td>
+</tr>
+<tr>
+<td style="text-align:left">Codeforces Round 934 (Div. 1)</span></td>
+<td>2024-03-17</span></td>
+<td>3434</span></td>
+<td style="color:#FF0000;">3572</span></td>
+<td class="positive">+138</span></td>
+<td><strong>1</strong></span></td>
+<td><span class="solved">A</span> <span class="solved">B</span> <span class="solved">C</span> <span class="solved">D</span> <span class="solved">E</span> </span></td>
+</tr>
+<tr>
+<td style="text-align:left">Codeforces Round 930 (Div. 1)</span></td>
+<td>2024-03-01</span></td>
+<td>3395</span></td>
+<td style="color:#FF0000;">3434</span></td>
+<td class="positive">+39</span></td>
+<td><strong>4</strong></span></td>
+<td><span class="solved">A</span> <span class="solved">B</span> <span class="solved">C</span> <span class="solved">D</span> <span class="practiced">E</span> </span></td>
+</tr>
+<tr>
+<td style="text-align:left">think-cell Round 1</span></td>
+<td>2024-02-18</span></td>
+<td>3375</span></td>
+<td style="color:#FF0000;">3395</span></td>
+<td class="positive">+20</span></td>
+<td><strong>7</strong></span></td>
+<td><span class="solved">A</span> <span class="solved">B</span> <span class="solved">C</span> <span class="solved">D</span> <span class="solved">E</span> <span class="solved">F</span> <span class="solved">G</span> </span></td>
+</tr>
+<tr>
+<td style="text-align:left">Hello 2024</span></td>
+<td>2024-01-07</span></td>
+<td>3330</span></td>
+<td style="color:#FF0000;">3375</span></td>
+<td class="positive">+45</span></td>
+<td><strong>7</strong></span></td>
+<td><span class="solved">A</span> <span class="solved">B</span> <span class="solved">C</span> <span class="solved">D</span> <span class="solved">E</span> <span class="practiced">F</span> <span class="practiced">G</span> </span></td>
+</tr>
+<tr>
+<td style="text-align:left">Good Bye 2023</span></td>
+<td>2023-12-31</span></td>
+<td>3375</span></td>
+<td style="color:#FF0000;">3330</span></td>
+<td class="negative">-45</span></td>
+<td><strong>22</strong></span></td>
+<td><span class="solved">A</span> <span class="solved">B</span> <span class="solved">C</span> <span class="solved">D</span> <span class="solved">E</span> <span class="solved">H</span> </span></td>
+</tr>
+<tr>
+<td style="text-align:left">Pinely Round 3 (Div. 1 + Div. 2)</span></td>
+<td>2023-12-24</span></td>
+<td>3485</span></td>
+<td style="color:#FF0000;">3375</span></td>
+<td class="negative">-110</span></td>
+<td><strong>33</strong></span></td>
+<td><span class="solved">A</span> <span class="solved">B</span> <span class="solved">C</span> <span class="solved">D</span> <span class="solved">E</span> <span class="solved">F</span> <span class="solved">G</span> </span></td>
+</tr>
+<tr>
+<td style="text-align:left">CodeTON Round 7 (Div. 1 + Div. 2, Rated, P...</span></td>
+<td>2023-11-26</span></td>
+<td>3584</span></td>
+<td style="color:#FF0000;">3485</span></td>
+<td class="negative">-99</span></td>
+<td><strong>18</strong></span></td>
+<td><span class="solved">A</span> <span class="solved">B</span> <span class="solved">C</span> <span class="solved">D</span> <span class="solved">E</span> <span class="solved">F</span> </span></td>
+</tr>
+<tr>
+<td style="text-align:left">Codeforces Round 908 (Div. 1)</span></td>
+<td>2023-11-08</span></td>
+<td>3557</span></td>
+<td style="color:#FF0000;">3584</span></td>
+<td class="positive">+27</span></td>
+<td><strong>4</strong></span></td>
+<td><span class="solved">A</span> <span class="solved">B</span> <span class="solved">C</span> <span class="solved">D</span> <span class="solved">E</span> </span></td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</body>
+</html>
